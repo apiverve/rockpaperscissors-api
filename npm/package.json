@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/rockpaperscissors",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Rock Paper Scissors API simulates the classic hand game with detailed outcome analysis, statistics, and support for multiple rounds.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }
