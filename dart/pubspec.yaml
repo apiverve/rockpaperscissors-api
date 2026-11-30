@@ -1,6 +1,6 @@
 name: apiverve_rockpaperscissors
 description: "Rock Paper Scissors API simulates the classic hand game with detailed outcome analysis, statistics, and support for multiple rounds."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/rockpaperscissors?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/rockpaperscissors-api/tree/main/dart
 
