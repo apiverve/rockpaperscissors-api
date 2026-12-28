@@ -4,6 +4,6 @@ require_relative "apiverve_rockpaperscissors/client"
 
 module APIVerve
   module Rockpaperscissors
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
